@@ -4,7 +4,7 @@
   "package": "com.serilum.thornybushprotection.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "SweetBerryBushMixin"
+    "SweetBerryBushBlockMixin"
   ],
   "client": [
   ],

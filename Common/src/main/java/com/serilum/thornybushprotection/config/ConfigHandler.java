@@ -1,6 +1,6 @@
 package com.serilum.thornybushprotection.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.thornybushprotection.util.Reference;
 
 import java.util.Arrays;
